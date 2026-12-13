@@ -1,16 +1,46 @@
+
 # Python Virtual Environment
 venv/
+.venv/
 
 # Python Cache
 __pycache__/
 *.py[cod]
+*.pyo
 
 # VS Code
 .vscode/
 
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+
+# Database Files
+Database/*.db
+Database/*.sqlite
+Database/*.sqlite3
+
+# Router Configuration Backups
+Backups/*
+!Backups/.gitkeep
+
 # Logs
+Logs/*
+!Logs/.gitkeep
 *.log
+
+# Generated Reports
+Reports/*.txt
+Reports/*.csv
+Reports/*.json
 
 # Operating System Files
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
